@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "208936910626",
+    "project_id": "lavanda-f1c12",
+    "storage_bucket": "lavanda-f1c12.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208936910626:android:26eeab7260d14416052f7b",
+        "android_client_info": {
+          "package_name": "com.lavanda.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHFh-AF39379vsgtAYyptubbb0rSJKirc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
